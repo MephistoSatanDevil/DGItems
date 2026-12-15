@@ -49,6 +49,11 @@ LANGUAGE ~English~
 		 ~DGItems/lang/english/dialog.tra~
 		 ~DGItems/lang/english/setup.tra~
 		 
+LANGUAGE ~Simplified Chinese~
+			 ~schinese~
+			 ~DGItems/lang/schinese/dialog.tra~
+			 ~DGItems/lang/schinese/setup.tra~
+
 LANGUAGE ~Francais (par Prof Errata)~ 
 		 ~French~
 		 ~DGItems/lang/French/dialog.tra~
